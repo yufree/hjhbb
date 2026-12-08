@@ -9481,3 +9481,75 @@ Response to Letter to the Editor Regarding “Is Persistence a Hazard?”
 链接：https://www.nature.com/articles/s43586-026-00534-y
 
 题目：Agentic AI systems for scientific discovery
+
+- 这类首先发现式研究在这个时代已经有点古典了，很多工业品只要有人用就大概率环境检出，更重要的环境问题是风险与危害的量级，否则就会出现为了控制某种污染物引入纳米材料等更多搞不清危害的东西，陷入自己给自己制造问题的循环里。
+
+推荐人：于淼
+
+链接：https://pubs.acs.org/estlcu/article/doi/10.1021/acs.estlett.6c00919/5481930/First-Evidence-of-Organic-Light-Emitting-Materials
+
+题目：First Evidence of Organic Light-Emitting Materials in Municipal Sewage: Occurrence, Fate, and Mass Balance
+
+- 这是硬币的另一面，讲了 PFAS 行业如何通过在组织内部制造怀疑来掩盖他们已知的风险，通过揭密材料才知道他们自己内部科学家都不知道前任科学家已经发现了问题。
+
+推荐人：于淼
+
+链接：https://pubs.acs.org/evhpaz/article/134/8/955/5471500/Internal-Organizational-Strategies-to-Manufacture
+
+题目：Internal Organizational Strategies to “Manufacture Doubt”: A PFAS Case Study
+
+- 这项研究基于 99 个国家 1017 个野外河流站点检测到的浓度，制备了 53 种活性药物成分的实验混合溶液。利用这些溶液开展了急性混合毒性测试，然后利用24 个地理空间预测因子构建了全球尺度的机器学习模型，发现遏制六个关键污染源可使全球河流中药物混合物超标情况减半，这是子刊最喜欢的从烧瓶到全球的论文样本，同样的思路也可以换溶液组分做模拟，估计你看到这条的时候很多人已经在用agent做排列组合了。
+
+推荐人：于淼
+
+链接：https://www.nature.com/articles/s41561-026-02096-w
+
+题目：Curbing six key sources could halve pharmaceutical mixture exceedance in global rivers
+
+- 数据中心现在算是风口浪尖话题，一方面巨大的耗电量给化石燃料电厂续命影响全球变暖，另一方面背后的AI浪潮又是个少数人获益的经济模型，nature这篇社论就讨论了前半部分。一项新技术如果无法实现普惠，那么抵制就不可避免。
+
+推荐人：于淼
+
+链接：https://www.nature.com/articles/d41586-026-03708-6
+
+题目：How to make AI data centres more sustainable
+
+- 自然环境有益于健康，但关于其与 SARS-CoV-2 检测阳性之间的关联证据有限。本研究探讨了这些关联发现更高的社区绿化水平以及更多小型和中型绿地，而非绿地面积或规模，与较低的检测阳性概率呈弱相关。这类相关性分析往往带有很强的因果暗示性，但新冠出现在数据基建较好的时代，为后面研究提供了很多可以挖掘的数据。
+
+推荐人：于淼
+
+链接：https://www.nature.com/articles/s44528-026-00058-7
+
+题目：Associations between neighbourhood natural environment characteristics and SARS-CoV-2 infection in the UK COVID-19 infection survey
+
+- 这项研究关注了大语言模型在环境相关问题上的幻觉，在四种开放权重模型和三个商业级最先进大语言模型中，以英语和中文进行评估时，开放权重模型在 50%至 70%的事实上出现幻觉，而商业模型仅在 7%至 15%的事实上出现幻觉的同时存在严重的地理与语言不平衡现象：大语言模型在美国相关事实上的幻觉发生率要低得多，且在以英语进行提示时也是如此。尽管模型在产生幻觉时的平均置信度较低，但仍有相当比例的错误答案是以高 token 级别置信度产生的。
+
+推荐人：于淼
+
+链接：https://pubs.acs.org/esthag/article-abstract/60/46/33400/5466850/Patterns-and-Mitigation-of-Large-Language-Models
+
+题目：Patterns and Mitigation of Large Language Models’ Hallucinations on Environmental Regulatory Facts
+
+- 这项全湖实验用真实生态系统的物质平衡推翻了“微塑料会长期悬浮在水中”的实验室静态假设，证明它们会迅速沉降湖底或搁浅岸边——这既将生态风险评估的焦点从开阔水体修正到了底栖与滨岸生物，也给出了只要切断源头输入、自然水体就能快速自净恢复的乐观治理依据。
+
+推荐人：于淼
+
+链接：https://pubs.acs.org/esthag/article-abstract/60/46/33597/5467501/Microplastics-Rapidly-Sink-and-Beach-in-a-Whole?redirectedFrom=fulltext
+
+题目：Microplastics Rapidly Sink and Beach in a Whole-Lake Experiment
+
+- 人类肠道脱落细胞和生活污水中含有高拷贝数的线粒体 DNA，这项工作证明了人类线粒体 HVRII 测序可以作为一种高灵敏度、高特异性的分子示踪剂，用于绘制地下水系统中的人类活动输入图谱和含水层连通网络。
+
+推荐人：于淼
+
+链接：https://pubs.acs.org/esthag/article/doi/10.1021/acs.est.6c06290/5474530/Human-Mitochondrial-HVRII-as-an-Indicator-of
+
+题目：Human Mitochondrial HVRII as an Indicator of Island Groundwater Connectivity
+
+- 这项跨学科研究利用实时高分辨质谱追踪商业写字楼空气，首次在真实职场中证实：诱发办公室员工负面情绪的不是室内的臭氧本身，而是臭氧与人体皮肤油脂、建材释放物发生次生氧化反应生成的活性产物，从而将室内空气暴露组学与人类急性情绪反应直接打通。
+
+推荐人：于淼
+
+链接：https://pubs.acs.org/esthag/article-abstract/doi/10.1021/acs.est.6c11636/5474956/Products-of-Indoor-Ozone-Chemistry-Are-Associated?redirectedFrom=fulltext
+
+题目：Products of Indoor Ozone Chemistry Are Associated with Office Workers’ Negative Emotion
