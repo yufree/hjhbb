@@ -9482,6 +9482,10 @@ Response to Letter to the Editor Regarding “Is Persistence a Hazard?”
 
 题目：Agentic AI systems for scientific discovery
 
+## 十一月 {-}
+
+### 研究动态 {-}
+
 - 这类首先发现式研究在这个时代已经有点古典了，很多工业品只要有人用就大概率环境检出，更重要的环境问题是风险与危害的量级，否则就会出现为了控制某种污染物引入纳米材料等更多搞不清危害的东西，陷入自己给自己制造问题的循环里。
 
 推荐人：于淼
